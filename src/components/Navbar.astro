@@ -14,7 +14,7 @@ const navItem: NavItem[] = [
 	{ name:'Categories', href:'/categories'},
 ];
 ---
-<nav class="w-[375px] py-2.5 flex justify-between items-center">
+<nav class="py-2.5 flex justify-between items-center">
 	<Logo />
 	<IconOpen id="open-btn" class="cursor-pointer" />
 
@@ -25,7 +25,7 @@ const navItem: NavItem[] = [
 						{
 							navItem.map((item: NavItem)=>(
 								<li>
-								<a class="text-lg cursor-pointer hover:text-Dark-grayish-blue" href={item.href}>{item.name}</a>
+								<a class="text-lg cursor-pointer hover:text-Soft-orange" href={item.href}>{item.name}</a>
 								</li>
 							))
 						}

@@ -11,9 +11,12 @@ import Navbar from "../components/Navbar.astro";
 		<meta name="generator" content={Astro.generator} />
 		<title>Astro</title>
 	</head>
-	<body class="flex flex-col items-center font-Inter bg-amber-600">
-		<Navbar />
-        <!-- Etiqueta que representa al contenido que varia -->
-		<slot />
+	<body class="flex flex-col items-center font-Inter">
+		<main class="w-[375px]">
+			<Navbar />
+			<!-- Etiqueta que representa al contenido que varia -->
+			<slot />
+		</main>
+		
 	</body>
 </html>
