@@ -5,7 +5,10 @@ interface New {
     title: string;
     description: string;
 }
-
+interface Props{
+    styles?: string;
+}
+const {styles}= Astro.props;
 const articles: New[] = [
     {
         title:'Hydrogen VS Electric Cars',
@@ -21,11 +24,11 @@ const articles: New[] = [
     },
 ]
 ---
-<section class="bg-Very-dark-blue text-Off-white py-4 px-6 mb-16">
+<section class={`bg-Very-dark-blue text-Off-white py-4 px-6 mb-16 ${styles}`}>
     <h1 class="text-Soft-orange font-bold text-[2rem]">New</h1>
     {
         articles.map((articles: New)=> (
-            <article class="border-b border-Grayish-blue py-8 last:border-none">
+            <article class="border-b border-Grayish-blue py-8 xl:py-6 last:border-none">
                 <a href="#" class="font-extrabold text-xl inline-block mb-2 hover:text-Soft-orange">{articles.title}</a>
                 <p>{articles.description}</p>
             </article>

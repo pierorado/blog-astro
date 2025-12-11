@@ -1,0 +1,34 @@
+---
+interface NavItem {
+  name: string;
+  href: string;
+}
+const navItem: NavItem[] = [
+  { name: "Home", href: "/" },
+  { name: "New", href: "/new" },
+  { name: "Popular", href: "/popular" },
+  { name: "Trending", href: "/trending" },
+  { name: "Categories", href: "/categories" },
+];
+
+interface Props {
+    isHorizontal?: boolean;
+
+}
+const {isHorizontal = false} = Astro.props;
+---
+
+<ul class={`flex gap-6 ${isHorizontal? 'flex-row nt-0 hidden lg:flex' : 'flex-col w-64  mt-[88px]'}`}>
+  {
+    navItem.map((item: NavItem) => (
+      <li>
+        <a
+          class="text-lg cursor-pointer hover:text-Soft-orange"
+          href={item.href}
+        >
+          {item.name}
+        </a>
+      </li>
+    ))
+  }
+</ul>
