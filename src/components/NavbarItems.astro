@@ -16,6 +16,7 @@ interface Props {
 
 }
 const {isHorizontal = false} = Astro.props;
+const currenPathname = Astro.url.pathname;
 ---
 
 <ul class={`flex gap-6 ${isHorizontal? 'flex-row nt-0 hidden lg:flex' : 'flex-col w-64  mt-[88px]'}`}>
@@ -23,8 +24,8 @@ const {isHorizontal = false} = Astro.props;
     navItem.map((item: NavItem) => (
       <li>
         <a
-          class="text-lg cursor-pointer hover:text-Soft-orange"
-          href={item.href}
+          class={`text-lg cursor-pointer hover:text-Soft-orange ${currenPathname === item.href && 'text-Soft-orange' }`}
+          href={item.href}}
         >
           {item.name}
         </a>

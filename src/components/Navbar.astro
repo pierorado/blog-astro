@@ -5,7 +5,10 @@ import IconOpen from '../assets/images/icon-menu.svg';
 import NavbarItems from './NavbarItems.astro';
 ---
 <nav class="py-2.5 flex justify-between items-center">
-	<Logo />
+	<a href="/">
+      <Logo />
+	</a>
+
 	<IconOpen id="open-btn" class="cursor-pointer lg:hidden" />
 	<NavbarItems isHorizontal = {true}/>
 		<div id="menu-modal" class="bg-black/50 fixed inset-0 hidden">
